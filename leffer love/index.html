@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leffer Love 💔</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    color: white;
+    background: linear-gradient(270deg, #ff00ff, #00ffff, #ff0080, #00ffcc);
+    background-size: 800% 800%;
+    animation: neonBG 10s ease infinite;
+}
+
+@keyframes neonBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+header {
+    text-align: center;
+    padding: 40px;
+    background: rgba(0,0,0,0.7);
+    box-shadow: 0 0 25px #ff00ff;
+}
+
+header h1 {
+    font-size: 3em;
+    text-shadow: 0 0 10px #fff, 0 0 20px #ff00ff;
+}
+
+.frase {
+    font-style: italic;
+    margin-top: 15px;
+    color: #00ffff;
+    text-shadow: 0 0 10px #00ffff;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: rgba(0,0,0,0.8);
+    padding: 15px;
+}
+
+nav a {
+    color: #00ffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff00ff;
+}
+
+section {
+    padding: 50px;
+    text-align: center;
+}
+
+.card {
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 15px;
+    max-width: 700px;
+    transition: 0.4s;
+    box-shadow: 0 0 10px #00ffff;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #ff00ff, 0 0 40px #00ffff;
+}
+
+/* GALERIA */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.insta-card {
+    background: rgba(0,0,0,0.6);
+    border-radius: 15px;
+    padding: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 10px #00ffff;
+}
+
+.insta-card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #ff00ff;
+}
+
+.insta-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* BOTÃO INSTAGRAM DESTACADO */
+.insta-destaque {
+    margin-top: 40px;
+    text-align: center;
+}
+
+.insta-destaque a {
+    display: inline-block;
+    padding: 15px 25px;
+    font-size: 20px;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg, #ff00ff, #00ffff);
+    box-shadow: 0 0 15px #ff00ff, 0 0 30px #00ffff;
+    transition: 0.3s;
+}
+
+.insta-destaque a:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #ff00ff, 0 0 50px #00ffff;
+}
+
+/* CAIXA DE CONSELHOS */
+.conselho-box{
+    position: fixed;
+    bottom: 15px;
+    right: 15px;
+    width: 220px;
+    background: rgba(0,0,0,0.7);
+    border-radius: 10px;
+    padding: 10px;
+    font-size: 13px;
+    box-shadow: 0 0 10px #00ffff;
+}
+
+.conselho-header{
+    font-weight: bold;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.conselho-chat{
+    max-height: 120px;
+    overflow-y: auto;
+    margin-bottom: 5px;
+}
+
+.conselho-chat p{
+    margin: 3px 0;
+}
+
+.conselho-box input{
+    width: 100%;
+    padding: 5px;
+    border: none;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.8);
+}
+</style>
+
+</head>
+
+<body>
+
+<audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mp3">
+</audio>
+
+<header>
+    <h1>Leffer Love 💔</h1>
+    <p>O especialista em amor que nunca acerta 😅</p>
+    <p class="frase">
+        "Leffer sempre dá conselhos no amor, mas sempre quando é sua vez dá errado."
+    </p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#carta">Carta</a>
+    <a href="#vida">Vida</a>
+    <a href="#galeria">Galeria</a>
+</nav>
+
+<section id="sobre">
+    <h2>Sobre Leffer</h2>
+    <div class="card">
+        <p>Leffer Love ajuda todos no amor... menos ele mesmo 😅</p>
+        <p>Um cara engraçado, parceiro e em busca de um amor verdadeiro ❤️</p>
+    </div>
+</section>
+
+<section id="carta">
+    <h2>Carta do Leffer ❤️</h2>
+    <div class="card">
+        <p>Fala... aqui é o Leffer 💔</p>
+        <p>Eu ajudo todo mundo no amor… mas quando é comigo, dá errado 😅</p>
+        <p>Mesmo assim, eu ainda acredito no amor de verdade.</p>
+        <p>Queria alguém pra viver momentos simples, dar risada e estar junto.</p>
+        <p>Talvez eu erre… mas eu sigo tentando ❤️</p>
+    </div>
+</section>
+
+<section id="vida">
+    <h2>Estilo de Vida</h2>
+    <div class="card">
+        <p>🏍️ Motos</p>
+        <p>🏐 Futevôlei</p>
+        <p>📍 Joinville</p>
+    </div>
+</section>
+
+<section id="galeria">
+    <h2>Galeria 📸</h2>
+
+    <div class="galeria">
+        <div class="insta-card" onclick="abrirInsta()">
+            <div class="insta-icon">📸</div>
+            <p>Fotos</p>
+        </div>
+
+        <div class="insta-card" onclick="abrirInsta()">
+            <div class="insta-icon">🎥</div>
+            <p>Vídeos</p>
+        </div>
+
+        <div class="insta-card" onclick="abrirInsta()">
+            <div class="insta-icon">🔥</div>
+            <p>Posts</p>
+        </div>
+
+        <div class="insta-card" onclick="abrirInsta()">
+            <div class="insta-icon">❤️</div>
+            <p>Momentos</p>
+        </div>
+    </div>
+
+    <!-- BOTÃO DESTACADO -->
+    <div class="insta-destaque">
+        <a href="https://www.instagram.com/lrleffer/" target="_blank">
+            📩 Entre em contato com Leffer
+        </a>
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 - Leffer Love 💔</p>
+</footer>
+
+<!-- CAIXA DE CONSELHOS -->
+<div class="conselho-box">
+    <div class="conselho-header">💬 Conselho</div>
+    <div class="conselho-chat" id="chat"></div>
+    <input type="text" id="msg" placeholder="Pedir conselho...">
+</div>
+
+<script>
+function abrirInsta(){
+    window.open("https://www.instagram.com/lrleffer/", "_blank");
+}
+
+const respostas = [
+"Segue o coração... 😅",
+"Tenta mais uma vez...",
+"Talvez não era pra ser...",
+"Confia em mim (mesmo eu errando 😂)",
+"O amor vem..."
+];
+
+document.getElementById("msg").addEventListener("keypress", function(e){
+    if(e.key === "Enter" && this.value.trim() !== ""){
+        let chat = document.getElementById("chat");
+
+        let user = document.createElement("p");
+        user.innerHTML = "<b>Você:</b> " + this.value;
+
+        let bot = document.createElement("p");
+        bot.innerHTML = "<b>Leffer:</b> " + respostas[Math.floor(Math.random()*respostas.length)];
+
+        chat.appendChild(user);
+        chat.appendChild(bot);
+
+        this.value = "";
+        chat.scrollTop = chat.scrollHeight;
+    }
+});
+</script>
+
+</body>
+</html>
